@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Suite">
+  <test thread-count="5" parallel="tests" name="Test">
+    <classes>
+    <class name="com.Habitica.SmokeTC.ChallangesLinkTest">
+      <methods>
+      <include name="ChallangelinkTest"></include>
+      </methods>
+     
+      </class>
+      <class name="com.Habitica.IntegrationTC.ChallangesTest">
+      <methods>
+      <include name="AddaChallangesTest"></include>
+      </methods>
+      </class>
+      <class name="com.Habitica.EndToEndTC.DeleteHabitTest">
+      <methods>
+      <include name="SetTaskOrder"></include>
+      </methods>
+       </class>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
